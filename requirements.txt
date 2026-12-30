@@ -1,0 +1,9 @@
+torch
+numpy
+scipy
+h5py
+matplotlib
+tqdm
+torchsummary
+# py_cwt2d is used by the Python-CWT notebook; install from its source if pip cannot resolve it
+py_cwt2d

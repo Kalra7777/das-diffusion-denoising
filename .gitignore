@@ -1,0 +1,13 @@
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+data/
+*.mat
+*.h5
+*.npy
+Diff_out_*.mat
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/
