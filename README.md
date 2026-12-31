@@ -47,9 +47,13 @@ progress. Honest limitations of the current state:
   this repo; notebooks expect them under `data/` and `checkpoints/`.
 - Notebooks import a local `Utils` package (`Utils.utils`, `Utils.cmap`,
   `Utils.fk`, `Utils.CompactDiff_5`, and `Utils.bp` in the Python-CWT
-  notebook) that is not yet included. Extracting the shared code
-  (`GaussianDiffusion`, beta schedules, `LogCoshLoss`, patching, FK filter)
-  into a `src/` package is the next increment.
+  notebook) that is not yet included, so they still do not run standalone.
+- The code that was copy-pasted identically into all four notebooks now
+  lives in `src/das_diffusion/` (`GaussianDiffusion`, linear/cosine beta
+  schedules, `LogCoshLoss`, `patchify`, `lr_schedule`), with tests in
+  `tests/test_shared_modules.py`. The model definition
+  (`Utils.CompactDiff_5`), FK filter, colormaps and data loading still
+  need the original `Utils` package.
 - Project report/presentation PDFs are not committed (TODO: add a link).
 
 ## How to run (once data + Utils are in place)
